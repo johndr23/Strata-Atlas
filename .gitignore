@@ -1,0 +1,9 @@
+/work/
+/.venv/
+__pycache__/
+*.pyc
+*.log
+.env*
+*.strata
+*.safetensors
+*.gguf
